@@ -1,5 +1,30 @@
 using DsaCode.Interfaces;
 
+/*
+========================================
+Problem: Reverse Linked List
+
+Concept:
+- Reverse pointer direction in a singly linked list
+
+Approach:
+- Use 3 pointers:
+    prev → previous node
+    curr → current node
+    next → store next node
+
+Steps:
+1. Store next node
+2. Reverse current pointer
+3. Move prev and curr forward
+
+Time Complexity: O(n)
+Space Complexity: O(1)
+
+========================================
+*/
+
+
 namespace DsaCode.LinkedList
 {
 

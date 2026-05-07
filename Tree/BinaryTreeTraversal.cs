@@ -1,6 +1,27 @@
 using System;
 using DsaCode.Interfaces;
 
+/*
+========================================
+Problem: Binary Tree Traversal
+
+Concept:
+- DFS traversal of binary tree
+
+Types:
+- Preorder: Root → Left → Right
+- Inorder: Left → Root → Right
+- Postorder: Left → Right → Root
+
+Approach:
+- Use recursion with base condition (root == null)
+
+Time Complexity: O(n)
+Space Complexity: O(h)
+
+========================================
+*/
+
 namespace DsaCode.Trees
 {
     // If Interviewer ask, about trees, tell
